@@ -1,0 +1,13 @@
+{
+  "stage": "full_protection",
+  "timestamp": "2026-05-25T11:33:04.328Z",
+  "p50_latency_ms": 384,
+  "p95_latency_ms": 951,
+  "p99_latency_ms": 2102,
+  "rps": 185.54,
+  "total_requests": 64206,
+  "error_rate_pct": 0,
+  "avg_latency_ms": 451,
+  "min_latency_ms": 6,
+  "max_latency_ms": 2145
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "waf_detection",
+  "timestamp": "2026-05-25T10:59:26.329Z",
+  "p50_latency_ms": 322,
+  "p95_latency_ms": 624,
+  "p99_latency_ms": 1220,
+  "rps": 236.31,
+  "total_requests": 81739,
+  "error_rate_pct": 0,
+  "avg_latency_ms": 344,
+  "min_latency_ms": 3,
+  "max_latency_ms": 1245
+}

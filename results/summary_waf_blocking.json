@@ -1,0 +1,13 @@
+{
+  "stage": "waf_blocking",
+  "timestamp": "2026-05-25T11:06:30.136Z",
+  "p50_latency_ms": 358,
+  "p95_latency_ms": 753,
+  "p99_latency_ms": 1684,
+  "rps": 208.87,
+  "total_requests": 72242,
+  "error_rate_pct": 0,
+  "avg_latency_ms": 396,
+  "min_latency_ms": 4,
+  "max_latency_ms": 1718
+}

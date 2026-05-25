@@ -1,0 +1,33 @@
+services:
+  app:
+    build: ./app
+    container_name: diploma_app
+    environment:
+      - PORT=3000
+      - ENABLE_HELMET=false
+      - ENABLE_RATE_LIMIT=false
+      - ENABLE_VALIDATION=false
+    networks:
+      - diploma_net
+    restart: unless-stopped
+
+  nginx:
+    image: owasp/modsecurity-crs:nginx-alpine
+    container_name: diploma_nginx_waf
+    ports:
+      - "80:8080"
+    environment:
+      - BACKEND=http://app:3000
+      - MODSEC_RULE_ENGINE=DetectionOnly
+      - ANOMALY_INBOUND=10
+      - ANOMALY_OUTBOUND=10
+      - NGINX_ENVSUBST_OUTPUT_DIR=/etc/nginx
+    depends_on:
+      - app
+    networks:
+      - diploma_net
+    restart: unless-stopped
+
+networks:
+  diploma_net:
+    driver: bridge

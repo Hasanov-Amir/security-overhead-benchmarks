@@ -1,0 +1,13 @@
+{
+  "stage": "baseline",
+  "timestamp": "2026-05-25T10:19:15.145Z",
+  "p50_latency_ms": 157,
+  "p95_latency_ms": 259,
+  "p99_latency_ms": 592,
+  "rps": 437.3,
+  "total_requests": 151196,
+  "error_rate_pct": 0,
+  "avg_latency_ms": 162,
+  "min_latency_ms": 1,
+  "max_latency_ms": 604
+}

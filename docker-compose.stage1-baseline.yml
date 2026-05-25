@@ -1,0 +1,29 @@
+services:
+  app:
+    build: ./app
+    container_name: diploma_app
+    environment:
+      - PORT=3000
+      - ENABLE_HELMET=false
+      - ENABLE_RATE_LIMIT=false
+      - ENABLE_VALIDATION=false
+    networks:
+      - diploma_net
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.25-alpine
+    container_name: diploma_nginx
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/nginx-baseline.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - app
+    networks:
+      - diploma_net
+    restart: unless-stopped
+
+networks:
+  diploma_net:
+    driver: bridge
